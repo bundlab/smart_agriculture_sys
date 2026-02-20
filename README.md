@@ -1,3 +1,11 @@
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)
+![Machine Learning](https://img.shields.io/badge/AI-Scikit--Learn-orange)
+![Docker](https://img.shields.io/badge/Docker-Ready-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen)
+
 # 🌱 Smart Agriculture System
 
 A full-stack **Smart Agriculture platform** integrating **FastAPI, PostgreSQL, AI (Machine Learning), and Streamlit Dashboard**. This project is production-ready, deployable via Docker, and GitHub-ready for developers, startups, and research purposes.
